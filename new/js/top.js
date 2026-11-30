@@ -68,16 +68,9 @@ function updateConceptStrokes() {
   const bounds = conceptStage.getBoundingClientRect();
   if (!bounds.height) return;
   // 「彩（いろ）のある〜」の項目が画面いっぱい（ヘッダー下〜画面下）になった時点で止める
-  if (bounds.top > pinTop + 64) conceptStage.classList.remove('is-marked');
-  if (conceptStage.classList.contains('is-marked') || !lineCount || bounds.top > pinTop + 2) return;
+  if (bounds.top > pinTop + 220) conceptStage.classList.remove('is-marked');
+  if (conceptStage.classList.contains('is-marked') || !lineCount || bounds.top > pinTop + 140) return;
 
-  const homeEntry = ['', '#home', '#about'].includes(location.hash);
-  if (homeEntry && bounds.bottom > pinTop && !reduceMotion.matches) {
-    const lockAt = Math.round(window.scrollY + bounds.top - pinTop);
-    root.classList.add('concept-scroll-lock');
-    window.scrollTo({top:lockAt,behavior:'instant'});
-    unlockTimer = setTimeout(releaseConceptScroll, (lineCount - 1) * 265 + 300);
-  }
   conceptStage.classList.add('is-marked');
 
 }
