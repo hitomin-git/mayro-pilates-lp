@@ -642,3 +642,7 @@ footer{display:flex;flex-direction:column;align-items:center;gap:12px;padding:34
 .courses{gap:6px}
 .access-map-embed{margin:0 0 26px;max-width:760px;aspect-ratio:4/3}@media(min-width:700px){.access-map-embed{aspect-ratio:16/9}}
 .service-lead{text-align:center;margin:-6px auto 24px;padding-inline:6%;font-size:clamp(13px,3.4vw,16px);line-height:1.8;color:#4a423d}
+.service-selection{grid-template-rows:auto auto minmax(0,1fr)}
+.service-selection > h2{margin-bottom:clamp(6px,1.5svh,14px)}
+.service-lead{margin:0 auto clamp(10px,3svh,28px)}
+@media(max-width:700px){.service-selection{grid-template-rows:none}.service-lead{margin:0 auto 22px}}
