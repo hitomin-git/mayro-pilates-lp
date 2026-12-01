@@ -646,3 +646,4 @@ footer{display:flex;flex-direction:column;align-items:center;gap:12px;padding:34
 .service-selection > h2{margin-bottom:clamp(6px,1.5svh,14px)}
 .service-lead{margin:0 auto clamp(10px,3svh,28px)}
 @media(max-width:700px){.service-selection{grid-template-rows:none}.service-lead{margin:0 auto 22px}}
+footer{background:#333;color:#d9d4cc}footer .logo img{width:260px;height:auto}@media(max-width:700px){footer .logo img{width:200px}}footer small{color:#bdb7ae}
