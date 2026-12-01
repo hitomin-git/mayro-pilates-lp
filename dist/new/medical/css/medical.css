@@ -204,3 +204,11 @@
 .theme-medical .menu-hero,.theme-medical .menu-tabs-section,.theme-medical .hero{border-bottom-color:#e3e8eb!important}
 .theme-medical .flow-step-title{border-top:1px solid #dbe3e8}
 .theme-medical .home-plan-grid article{border-top:2px solid #cfdae1}
+
+/* 料金：背景色・上の太線をやめ、フォントは本文と同じ。文字の上下位置をそろえる */
+.theme-medical .home-pricing{background:#fff}
+.theme-medical .home-plan-grid article{background:#fff;border:1px solid #e3e8eb;border-top:1px solid #e3e8eb}
+.theme-medical :is(.menu-course-price,.home-plan-amount span,.home-plan-amount){font-family:var(--med-sans);font-variant-numeric:normal;font-feature-settings:normal}
+.theme-medical .menu-course-price-row{align-items:baseline}
+.theme-medical .menu-course-price,.theme-medical .menu-course-tax{line-height:1.6!important}
+.theme-medical .home-plan-amount{align-items:baseline}
