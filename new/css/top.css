@@ -611,10 +611,28 @@ header nav a.nav-sub{border:0;border-radius:0;padding:0}
 /* ---- スマホ：各行を折り返さず1行に収める（文字は画面幅に合わせて縮小） ---- */
 @media(max-width:700px){
   .concept-stage .about{padding-inline:12px}
-  .concept-stage .about .brand-origin{font-size:min(4.3vw,17px);white-space:nowrap}
-  .concept-stage .about h1{font-size:min(5.2vw,25px);white-space:nowrap;letter-spacing:0}
-  .concept-stage .about h2{font-size:min(4.7vw,22px);white-space:nowrap;letter-spacing:0}
-  .concept-stage .about p.approach{font-size:min(3.9vw,16px);white-space:nowrap;letter-spacing:0}
+  .concept-stage .about .brand-origin{font-size:min(3.9vw,17px);white-space:nowrap}
+  .concept-stage .about h1{font-size:min(4.5vw,25px);white-space:nowrap;letter-spacing:0}
+  .concept-stage .about h2{font-size:min(3.9vw,22px);white-space:nowrap;letter-spacing:0}
+  .concept-stage .about p.approach{font-size:min(3.5vw,16px);white-space:nowrap;letter-spacing:0}
   .concept-stage .about p:not(.brand-origin):not(.approach){font-size:min(3.6vw,15px);line-height:1.9;text-wrap:balance}
 }
 .concept-stage .about br{display:inline}
+
+html,body{overflow-x:clip}
+/* ---- コンセプト：フォント・色を統一、2コースを明示 ---- */
+.concept-stage .about,.concept-stage .about :is(h1,h2,p,span){font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}
+.concept-stage .about :is(h1,h2,p,.brand-origin){color:#251f1d;font-weight:500}
+.concept-stage .about .brand-origin{font-size:clamp(14px,1.6vw,18px);letter-spacing:.04em}
+.concept-stroke--medical,.concept-stroke--lifestyle,.concept-stroke{--marker-color:#e9d9bfb3}
+.courses{display:grid;gap:10px;width:min(100%,520px);margin:6px auto}
+.courses-label{font-size:12px!important;letter-spacing:.12em;color:#7a6a60!important;margin:0 0 2px!important}
+.concept-stage .about p.approach{margin:0;padding:14px 12px;background:#fff;border:1px solid #d9cfc2;border-left:4px solid #251f1d;text-align:center}
+.concept-stage .about p.approach:nth-of-type(1){counter-reset:c}
+/* ---- アクセス ---- */
+.access-details dt{font-weight:400;color:#7a6a60;font-size:.92em}
+.access-details dd{font-weight:400}
+.access-map-embed{margin-top:22px;max-width:760px;aspect-ratio:16/9;background:#ddd}
+.access-map-embed iframe{width:100%;height:100%;border:0;display:block}
+footer .logo img{height:28px;width:auto;display:block}
+footer{display:flex;flex-direction:column;align-items:center;gap:12px;padding:34px 20px}

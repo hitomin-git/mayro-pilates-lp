@@ -179,3 +179,9 @@
 /* フッター：濃紺 */
 .theme-medical .site-footer { background: var(--med-accent); color: #e8eef2; }
 .theme-medical .menu-tabs a { background: var(--med-paper); border: 1px solid var(--med-line); color: var(--med-accent); }
+
+/* メニューの枠線を解除（Lifestyleに近い軽い見た目） */
+.theme-medical .menu-tabs a,.theme-medical .menu-tabs-section a{border:0;background:#f1f5f2}
+.theme-medical .hero,.theme-medical .site-header{border-bottom:0}
+.theme-medical .menu-hero,.theme-medical .menu-hero-section{border-bottom:0}
+.theme-medical .home-plan-grid article,.theme-medical .price-card,.theme-medical .home-price-card{border:0;border-top:3px solid var(--med-accent);background:#f6f8f6}
