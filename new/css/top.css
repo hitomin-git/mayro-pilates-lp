@@ -617,3 +617,4 @@ header nav a.nav-sub{border:0;border-radius:0;padding:0}
   .concept-stage .about p.approach{font-size:min(3.9vw,16px);white-space:nowrap;letter-spacing:0}
   .concept-stage .about p:not(.brand-origin):not(.approach){font-size:min(3.6vw,15px);line-height:1.9;text-wrap:balance}
 }
+.concept-stage .about br{display:inline}
