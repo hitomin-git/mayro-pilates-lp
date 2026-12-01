@@ -212,3 +212,6 @@
 .theme-medical .menu-course-price-row{align-items:baseline}
 .theme-medical .menu-course-price,.theme-medical .menu-course-tax{line-height:1.6!important}
 .theme-medical .home-plan-amount{align-items:baseline}
+
+.theme-medical .home-plan-grid article{border:0!important}
+.theme-medical .home-plan-grid{border-block-color:#e3e8eb}

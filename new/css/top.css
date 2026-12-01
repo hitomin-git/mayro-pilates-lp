@@ -676,3 +676,22 @@ footer.site-foot{display:block;background:#333;color:#d9d4cc;padding:56px max(7%
 #service-cards .service-expanded h3{font-size:clamp(22px,min(3vw,4.4svh),44px);margin:2px 0 8px}
 #service-cards .service-expanded .service-topics li{font-size:12px;padding:2px 8px}
 #service-cards .service-expanded-body{padding:clamp(12px,2vw,30px)}
+
+/* 説明パネル：文字サイズは元のまま、余白だけを詰める */
+#service-cards .service-expanded .service-photo-copy p{font-size:revert;line-height:revert;margin:0 0 .45em}
+#service-cards .service-expanded h3{font-size:clamp(25px,3.8vw,54px);margin:4px 0 8px}
+#service-cards .service-expanded .service-topics li{font-size:revert;padding:revert}
+#service-cards .service-expanded-body{padding:clamp(10px,1.4vw,20px) clamp(14px,2.2vw,32px)}
+#service-cards .service-expanded-body > .service-topics{margin:6px 0 8px!important}
+#service-cards .service-expanded-body > .service-link{margin-top:2px}
+
+/* アクセス：Lifestyleと同じ「左に地図・右に情報」。スマホは地図を先頭に */
+.access-layout{display:flex;flex-direction:row-reverse;gap:40px;align-items:flex-start;max-width:none}
+.access-layout .access-details{flex:1;max-width:none}
+.access-layout .access-details>div{display:block;border-top:0;padding-block:10px}
+.access-layout .access-details dt{font-size:13px;color:#7a6a60;margin-bottom:2px}
+.access-layout .access-map-embed{flex:1;margin:0;max-width:none;aspect-ratio:auto;height:380px}
+@media(max-width:700px){.access-layout{flex-direction:column-reverse;gap:22px;width:100%}.access-layout .access-map-embed{width:100%;height:auto;aspect-ratio:4/3}}
+#service-cards .service-expanded .service-photo-copy p{line-height:1.6}
+#service-cards .service-expanded .service-topics{gap:4px}
+@media(min-width:701px) and (max-height:760px){#service-cards .service-expanded .service-photo-copy p{font-size:15px}}
