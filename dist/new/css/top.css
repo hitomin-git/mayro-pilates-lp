@@ -662,3 +662,11 @@ footer.site-foot{display:block;background:#333;color:#d9d4cc;padding:56px max(7%
 .foot-nav{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px}
 .foot-copy{margin:44px 0 0;padding-top:20px;border-top:1px solid #ffffff22;font-size:12px;color:#9d968c}
 @media(max-width:700px){footer.site-foot{padding:44px 24px 24px}.foot-logo img{width:200px}.foot-main{flex-direction:column}}
+
+/* Medical説明：スクロールバーを出さない */
+#service-cards .service-expanded-body{overflow:visible;max-height:none}
+#service-cards .medical .service-photo-copy p{font-size:clamp(12px,1.05vw,15px);line-height:1.75;margin:0 0 .6em}
+#service-cards .medical .service-expanded-body{padding:clamp(14px,2.4vw,36px)}
+#service-cards .service-expanded-body > .service-topics{display:none}
+#service-cards .service-expanded-body > :first-child h3{margin:4px 0 10px}
+#service-cards .service-expanded .service-photo-copy p{font-size:clamp(12px,min(1.05vw,2.1svh),15px);line-height:1.7;margin:0 0 .5em}

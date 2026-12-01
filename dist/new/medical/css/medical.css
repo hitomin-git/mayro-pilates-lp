@@ -195,3 +195,12 @@
 .theme-medical .menu-course-desc-1,.theme-medical .menu-course-desc-2,.theme-medical .menu-course-desc-3,.theme-medical .menu-course-desc-4{letter-spacing:normal;line-height:inherit}
 .theme-medical .menu-course-price,.theme-medical .menu-course-tax{font-family:var(--med-sans);font-weight:400;color:#333}
 .theme-medical .menu-main,.theme-medical .menu-hero{background:inherit}
+
+/* 金額の数字：桁幅をそろえて整列 */
+.theme-medical :is(.menu-course-price,.home-plan-amount span,.home-plan-amount){font-family:'Lato','Noto Sans JP',sans-serif;font-variant-numeric:tabular-nums lining-nums;font-feature-settings:"tnum" 1,"lnum" 1}
+.home-plan-amount em{font-style:normal;font-size:.5em;margin-left:.4em;color:#6b7780;letter-spacing:.05em}
+.menu-course-tax{color:#6b7780!important;font-size:15px!important}
+/* 横線を薄く */
+.theme-medical .menu-hero,.theme-medical .menu-tabs-section,.theme-medical .hero{border-bottom-color:#e3e8eb!important}
+.theme-medical .flow-step-title{border-top:1px solid #dbe3e8}
+.theme-medical .home-plan-grid article{border-top:2px solid #cfdae1}
