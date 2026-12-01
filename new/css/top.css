@@ -641,3 +641,4 @@ footer{display:flex;flex-direction:column;align-items:center;gap:12px;padding:34
 .concept-stage .about p.approach{background:none;border:0;padding:0}
 .courses{gap:6px}
 .access-map-embed{margin:0 0 26px;max-width:760px;aspect-ratio:4/3}@media(min-width:700px){.access-map-embed{aspect-ratio:16/9}}
+.service-lead{text-align:center;margin:-6px auto 24px;padding-inline:6%;font-size:clamp(13px,3.4vw,16px);line-height:1.8;color:#4a423d}
