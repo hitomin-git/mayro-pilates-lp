@@ -607,3 +607,13 @@ header nav a.nav-sub{border:0;border-radius:0;padding:0}
   #service-cards .service-card-desc{display:block;margin:10px 0 4px;font-size:13.5px;line-height:1.85;color:#4a423d}
   #service-cards .service-card-desc p{margin:0 0 .6em}
 }
+
+/* ---- スマホ：各行を折り返さず1行に収める（文字は画面幅に合わせて縮小） ---- */
+@media(max-width:700px){
+  .concept-stage .about{padding-inline:12px}
+  .concept-stage .about .brand-origin{font-size:min(4.3vw,17px);white-space:nowrap}
+  .concept-stage .about h1{font-size:min(5.2vw,25px);white-space:nowrap;letter-spacing:0}
+  .concept-stage .about h2{font-size:min(4.7vw,22px);white-space:nowrap;letter-spacing:0}
+  .concept-stage .about p.approach{font-size:min(3.9vw,16px);white-space:nowrap;letter-spacing:0}
+  .concept-stage .about p:not(.brand-origin):not(.approach){font-size:min(3.6vw,15px);line-height:1.9;text-wrap:balance}
+}
