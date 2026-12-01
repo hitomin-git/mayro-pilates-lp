@@ -670,3 +670,9 @@ footer.site-foot{display:block;background:#333;color:#d9d4cc;padding:56px max(7%
 #service-cards .service-expanded-body > .service-topics{display:none}
 #service-cards .service-expanded-body > :first-child h3{margin:4px 0 10px}
 #service-cards .service-expanded .service-photo-copy p{font-size:clamp(12px,min(1.05vw,2.1svh),15px);line-height:1.7;margin:0 0 .5em}
+/* 説明内のタグを復活（枠に収まるよう文字・余白を調整） */
+#service-cards .service-expanded-body > .service-topics{display:flex;margin:8px 0 12px!important}
+#service-cards .service-expanded .service-photo-copy p{font-size:clamp(11.5px,min(.98vw,1.85svh),15px);line-height:1.62;margin:0 0 .4em}
+#service-cards .service-expanded h3{font-size:clamp(22px,min(3vw,4.4svh),44px);margin:2px 0 8px}
+#service-cards .service-expanded .service-topics li{font-size:12px;padding:2px 8px}
+#service-cards .service-expanded-body{padding:clamp(12px,2vw,30px)}
