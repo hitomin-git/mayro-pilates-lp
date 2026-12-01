@@ -32,7 +32,7 @@
 
 /* ---- 見出しはすべて日本語（明朝・ゆったり）。プロトタイプのMedicalの落ち着いた雰囲気に合わせる ---- */
 .theme-medical {
-  --med-serif: 'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN',YuMincho,serif;
+  --med-serif: 'Noto Sans JP','Yu Gothic',Meiryo,sans-serif;
 }
 .theme-medical .section-eyebrow,
 .theme-medical .menu-hero-title,
@@ -185,3 +185,5 @@
 .theme-medical .hero,.theme-medical .site-header{border-bottom:0}
 .theme-medical .menu-hero,.theme-medical .menu-hero-section{border-bottom:0}
 .theme-medical .home-plan-grid article,.theme-medical .price-card,.theme-medical .home-price-card{border:0;border-top:3px solid var(--med-accent);background:#f6f8f6}
+
+.theme-medical :is(h1,h2,h3,.menu-hero-title,.menu-course-title){font-family:var(--med-sans);font-weight:500}
