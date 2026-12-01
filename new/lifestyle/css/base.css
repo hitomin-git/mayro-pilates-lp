@@ -1330,3 +1330,7 @@ body .menu-tabs.node>a:hover {
 .menu-course-price-row{flex-direction:column!important;align-items:center!important;gap:0}
 .menu-course-price,.menu-course-tax{font-family:var(--s-font-c6ad36d1)!important;line-height:1.6!important}
 .menu-course-tax{color:#666!important;font-size:15px!important}
+
+.home-plan-amount span{font:500 30px/1.5 var(--s-font-c6ad36d1),'Noto Sans JP',sans-serif}
+.home-plan-amount em{font-style:normal;font-size:13px;color:#666}
+.home-plan-tax{font-size:14px!important;color:#666!important;margin-top:2px}
