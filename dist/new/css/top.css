@@ -648,3 +648,17 @@ footer{display:flex;flex-direction:column;align-items:center;gap:12px;padding:34
 @media(max-width:700px){.service-selection{grid-template-rows:none}.service-lead{margin:0 auto 22px}}
 footer{background:#333;color:#d9d4cc}footer .logo img{width:260px;height:auto}@media(max-width:700px){footer .logo img{width:200px}}footer small{color:#bdb7ae}
 .footer-privacy{color:#d9d4cc;font-size:13px;text-decoration:underline}
+
+/* ---- フッター（Lifestyleに合わせた構成） ---- */
+footer.site-foot{display:block;background:#333;color:#d9d4cc;padding:56px max(7%,calc((100% - 1060px)/2)) 28px;text-align:left}
+.foot-main{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap}
+.foot-brand{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.foot-logo img{width:260px;height:auto;display:block}
+.foot-links{display:flex;flex-direction:column;gap:22px;min-width:200px}
+.foot-social{display:flex;align-items:center;gap:18px;font-size:14px}
+.foot-social span{color:#9d968c;letter-spacing:.08em}
+.foot-social a,.foot-nav a{color:#f1ede6;text-decoration:none}
+.foot-social a:hover,.foot-nav a:hover,.footer-privacy:hover{opacity:.7}
+.foot-nav{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px}
+.foot-copy{margin:44px 0 0;padding-top:20px;border-top:1px solid #ffffff22;font-size:12px;color:#9d968c}
+@media(max-width:700px){footer.site-foot{padding:44px 24px 24px}.foot-logo img{width:200px}.foot-main{flex-direction:column}}
