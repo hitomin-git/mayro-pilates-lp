@@ -138,3 +138,7 @@ header nav a:hover{opacity:.6}
 @media(prefers-reduced-motion:reduce){.card .ex:before,.ex-photo,.ex-body>*{transition:none!important}}
 /* フッター：ヘッダーと同じ欧文フォント */
 .foot-nav,.foot-nav a{font-family:var(--roman);font-size:17px;letter-spacing:.04em}
+
+/* アクセスの見出し：Lifestyleと同じ（小さな和文＋大きな Playfair の英字） */
+.access-head h2{font-family:var(--sans);font-size:18px;font-weight:400;letter-spacing:0;line-height:1.4;color:#333}
+.access-head p{font-family:"Playfair Display",Georgia,serif;font-size:clamp(44px,7vw,84px);font-weight:400;line-height:1.4;letter-spacing:0;color:#333}
