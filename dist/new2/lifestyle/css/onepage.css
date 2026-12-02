@@ -60,3 +60,6 @@ body details.op-qa[open]>p{display:block}
 body details.op-policy>summary{width:fit-content;margin:0 auto;gap:0}
 body details.op-policy[open]>div{display:block}
 @media(max-width:760px){.home-plan-grid{grid-template-columns:1fr 1fr}}
+
+/* PCでもある程度の幅でハンバーガーに切り替える */
+@media(max-width:1280px){.desktop-nav{display:none!important}.menu-toggle{display:flex!important}}

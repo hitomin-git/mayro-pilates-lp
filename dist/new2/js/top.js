@@ -28,3 +28,24 @@ const setNav = open => {
 };
 navToggle.addEventListener('click', () => setNav(!siteNav.classList.contains('is-open')));
 siteNav.addEventListener('click', e => { if (e.target.closest('a')) setNav(false); });
+
+// ホバー用パネルの写真を、カードの写真の位置から動かし始めるための座標を測る
+const grid = document.getElementById('service-cards');
+const cards = Array.from(grid.querySelectorAll('.card'));
+function measureCards(){
+  const g = grid.getBoundingClientRect();
+  cards.forEach(card => {
+    const src = card.querySelector('.card-photo').getBoundingClientRect();
+    const ph = card.querySelector('.ex-photo');
+    if (!src.width) return;
+    ph.style.setProperty('--sx', (src.left - g.left) + 'px');
+    ph.style.setProperty('--sy', (src.top - g.top) + 'px');
+    ph.style.setProperty('--sw', src.width + 'px');
+    ph.style.setProperty('--sh', src.height + 'px');
+  });
+}
+measureCards();
+addEventListener('resize', measureCards);
+addEventListener('load', measureCards);
+if (document.fonts) document.fonts.ready.then(measureCards);
+if ('ResizeObserver' in window) new ResizeObserver(measureCards).observe(grid);
