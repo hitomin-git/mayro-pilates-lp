@@ -1,0 +1,217 @@
+/* Medical Pilates テーマ：Lifestyleと同じ構成のまま、落ち着いた青灰色と生成りの背景で「専門的・清潔感」を出す */
+.theme-medical {
+  --med-accent: #2f4b5c;
+  --med-accent-soft: #e6ecef;
+  --med-paper: #f8f7f2;
+  --med-line: #998e826a;
+}
+.theme-medical { background: var(--med-paper); }
+.theme-medical .flow,
+.theme-medical .home-pricing { background: var(--med-paper); }
+.theme-medical .home-plan-grid article { border-color: var(--med-line); }
+.theme-medical .flow-step-badge { background: var(--med-accent); color: #fff; }
+
+/* 初回体験〜プラン提案の5ステップ */
+.flow-steps.flow-steps-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
+@media (max-width: 900px) {
+  .flow-steps.flow-steps-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .flow-steps.flow-steps-5 { grid-template-columns: 1fr; }
+}
+
+/* お客様の声：準備中 */
+.review-empty { display: flex; justify-content: center; padding: 48px 16px 24px; }
+.review-empty-text { font-size: 16px; line-height: 2; letter-spacing: .1em; color: #777; }
+
+/* スタッフ：資格 */
+.staff-qualifications { margin: 0 0 24px; padding: 20px 24px; background: var(--med-accent-soft); }
+.staff-qualifications-title { font-size: 13px; letter-spacing: .14em; color: var(--med-accent); margin-bottom: 10px; }
+.staff-qualifications-list { list-style: none; margin: 0; padding: 0; font-size: 15px; line-height: 2; color: #333; }
+.staff-qualifications-list li::before { content: "・"; color: var(--med-accent); }
+
+/* ---- 見出しはすべて日本語（明朝・ゆったり）。プロトタイプのMedicalの落ち着いた雰囲気に合わせる ---- */
+.theme-medical {
+  --med-serif: 'Noto Sans JP','Yu Gothic',Meiryo,sans-serif;
+}
+.theme-medical .section-eyebrow,
+.theme-medical .menu-hero-title,
+.theme-medical .staff-hero-title,
+.theme-medical .policy-hero-title,
+.theme-medical .menu-faq-title,
+.theme-medical .home-price-title h2 {
+  font-family: var(--med-serif);
+  font-size: clamp(30px, 4.4vw, 56px);
+  font-weight: 400;
+  letter-spacing: .1em;
+  line-height: 1.35;
+  color: #2c2a27;
+}
+.theme-medical .concept-lead,
+.theme-medical .flow-step-title,
+.theme-medical .menu-course-title,
+.theme-medical .menu-course-title-alt,
+.theme-medical .staff-card-name,
+.theme-medical .staff-trial-title {
+  font-family: var(--med-serif);
+  letter-spacing: .08em;
+}
+.theme-medical .concept-body,
+.theme-medical .flow-step-body,
+.theme-medical .menu-course-desc-1,
+.theme-medical .menu-course-desc-2,
+.theme-medical .menu-course-desc-3,
+.theme-medical .menu-course-desc-4,
+.theme-medical .staff-card-bio {
+  line-height: 2.1;
+  letter-spacing: .04em;
+}
+.theme-medical .site-header { background: #f8f7f2f5; border-bottom-color: #998e8240; }
+.theme-medical .flow-step-photo,
+.theme-medical .concept-photo,
+.theme-medical .course-photo img { border-radius: 0; }
+.theme-medical .faq-item, .theme-medical .staff-faq-item { border-color: var(--med-line); }
+.theme-medical .home-price-title { text-align: left; }
+.theme-medical .concept, .theme-medical .review, .theme-medical .access, .theme-medical .menu-main, .theme-medical .staff-main { background: var(--med-paper); }
+
+/* =====================================================================
+   Medical リニューアル：クリニカル・ミニマル
+   情報量は変えず、色・書体・罫線・余白だけで「評価と根拠」の印象に。
+   ===================================================================== */
+.theme-medical {
+  --med-accent: #1f3a4d;
+  --med-accent-soft: #e8eef2;
+  --med-paper: #f4f7f9;
+  --med-line: #c5d0d8;
+  --med-sans: 'Noto Sans JP','Yu Gothic',Meiryo,sans-serif;
+  background: #fff;
+  color: #243642;
+}
+.theme-medical .site-header { background: #fffffff2; border-bottom: 1px solid var(--med-line); }
+.theme-medical .desktop-nav { font-family: var(--med-sans); font-size: 14px; letter-spacing: .08em; }
+.theme-medical .desktop-nav a:hover { color: var(--med-accent); }
+
+/* 見出し：ゴシック＋左の青い縦線＋通し番号 */
+.theme-medical .home-main { counter-reset: medsec; }
+.theme-medical .concept-heading,
+.theme-medical .home-price-title,
+.theme-medical .review-heading,
+.theme-medical .flow-heading-text,
+.theme-medical .access-heading-text { counter-increment: medsec; }
+.theme-medical .concept-heading::before,
+.theme-medical .home-price-title::before,
+.theme-medical .review-heading::before,
+.theme-medical .flow-heading-text::before,
+.theme-medical .access-heading-text::before {
+  content: "0" counter(medsec);
+  display: block;
+  font: 600 13px/1 var(--med-sans);
+  letter-spacing: .3em;
+  color: #6b8596;
+  margin-bottom: 14px;
+}
+.theme-medical .section-eyebrow,
+.theme-medical .menu-hero-title,
+.theme-medical .staff-hero-title,
+.theme-medical .policy-hero-title,
+.theme-medical .menu-faq-title,
+.theme-medical .home-price-title h2 {
+  font-family: var(--med-sans);
+  font-weight: 500;
+  font-size: clamp(26px, 3.6vw, 42px);
+  letter-spacing: .08em;
+  color: var(--med-accent);
+  padding-left: 16px;
+  border-left: 4px solid var(--med-accent);
+}
+.theme-medical .concept-lead,
+.theme-medical .flow-step-title,
+.theme-medical .menu-course-title,
+.theme-medical .menu-course-title-alt,
+.theme-medical .staff-card-name,
+.theme-medical .staff-trial-title {
+  font-family: var(--med-sans);
+  font-weight: 500;
+  letter-spacing: .05em;
+  color: var(--med-accent);
+}
+
+/* セクションの背景は白と薄い青灰色を交互に */
+.theme-medical .concept, .theme-medical .review, .theme-medical .access { background: #fff; }
+.theme-medical .home-pricing, .theme-medical .flow { background: var(--med-paper); }
+.theme-medical .menu-main, .theme-medical .staff-main { background: #fff; }
+
+/* ヒーロー：寒色寄りに整え、下端に細い罫線 */
+.theme-medical .hero { border-bottom: 1px solid var(--med-line); }
+.theme-medical .hero-fade { background: linear-gradient(180deg,#1f3a4d12,#1f3a4d26 70%,#f4f7f9) !important; }
+
+/* 写真：角を立て、ずらした青灰色の面を添える */
+.theme-medical .concept-photo { box-shadow: 18px 18px 0 var(--med-accent-soft); border-radius: 0; }
+.theme-medical .access-photo { box-shadow: -18px 18px 0 var(--med-accent-soft); border-radius: 0; }
+.theme-medical .flow-step-photo, .theme-medical .gallery-image { border-radius: 0; filter: saturate(.88); }
+
+/* 料金：表のような四角いカード */
+.theme-medical .home-plan-grid article {
+  background: #fff;
+  border: 1px solid var(--med-line);
+  border-top: 3px solid var(--med-accent);
+  border-radius: 0;
+  box-shadow: none;
+}
+.theme-medical .home-plan-grid article h3 { font-family: var(--med-sans); font-weight: 600; color: var(--med-accent); letter-spacing: .06em; }
+.theme-medical .home-price-link { color: var(--med-accent); border-color: var(--med-accent); }
+
+/* 流れ：ステップを細い線でつなぎ、番号は四角いタグに */
+.theme-medical .flow-steps { position: relative; }
+.theme-medical .flow-step-badge { background: var(--med-accent); border-radius: 0; }
+.theme-medical .flow-step-title { padding-top: 14px; border-top: 2px solid var(--med-accent); margin-top: 14px; }
+
+/* メニュー・スタッフ・FAQ */
+.theme-medical .faq-item, .theme-medical .staff-faq-item { border-color: var(--med-line); background: transparent; }
+.theme-medical .faq-mark-alt-1, .theme-medical .faq-mark-alt-2, .theme-medical .faq-mark-hover, .theme-medical .faq-mark { color: #fff; background: var(--med-accent); }
+.theme-medical .staff-faq-mark-1, .theme-medical .staff-faq-mark-2, .theme-medical .staff-faq-mark-3 { color: #fff; background: var(--med-accent); }
+.theme-medical .staff-qualifications { background: var(--med-accent-soft); border-left: 4px solid var(--med-accent); }
+.theme-medical .staff-card-photo-1 { border-radius: 0; box-shadow: 14px 14px 0 var(--med-accent-soft); }
+
+/* フッター：濃紺 */
+.theme-medical .site-footer { background: var(--med-accent); color: #e8eef2; }
+
+/* メニューの枠線を解除（Lifestyleに近い軽い見た目） */
+.theme-medical .hero,.theme-medical .site-header{border-bottom:0}
+.theme-medical .menu-hero,.theme-medical .menu-hero-section{border-bottom:0}
+.theme-medical .home-plan-grid article,.theme-medical .price-card,.theme-medical .home-price-card{border:0;border-top:3px solid var(--med-accent);background:#f6f8f6}
+
+.theme-medical :is(h1,h2,h3,.menu-hero-title,.menu-course-title){font-family:var(--med-sans);font-weight:500}
+
+/* ---- メニューページ：Lifestyleと同じ見た目に戻す（左線・色・枠を解除） ---- */
+.theme-medical .menu-hero-title,
+.theme-medical .menu-faq-title,
+.theme-medical .menu-course-title,
+.theme-medical .menu-course-title-alt{
+  border-left:0;padding-left:0;color:#333;letter-spacing:normal;font-weight:400;font-family:var(--med-sans);
+}
+.theme-medical .menu-hero-title,.theme-medical .menu-faq-title{font-size:18px}
+.theme-medical .menu-course-title,.theme-medical .menu-course-title-alt{font-size:28px}
+.theme-medical .menu-course-desc-1,.theme-medical .menu-course-desc-2,.theme-medical .menu-course-desc-3,.theme-medical .menu-course-desc-4{letter-spacing:normal;line-height:inherit}
+.theme-medical .menu-course-price,.theme-medical .menu-course-tax{font-family:var(--med-sans);font-weight:400;color:#333}
+.theme-medical .menu-main,.theme-medical .menu-hero{background:inherit}
+
+/* 金額の数字：桁幅をそろえて整列 */
+.theme-medical :is(.menu-course-price,.home-plan-amount span,.home-plan-amount){font-family:'Lato','Noto Sans JP',sans-serif;font-variant-numeric:tabular-nums lining-nums;font-feature-settings:"tnum" 1,"lnum" 1}
+.home-plan-amount em{font-style:normal;font-size:.5em;margin-left:.4em;color:#6b7780;letter-spacing:.05em}
+.menu-course-tax{color:#6b7780!important;font-size:15px!important}
+/* 横線を薄く */
+.theme-medical .menu-hero,.theme-medical .menu-tabs-section,.theme-medical .hero{border-bottom-color:#e3e8eb!important}
+.theme-medical .flow-step-title{border-top:1px solid #dbe3e8}
+.theme-medical .home-plan-grid article{border-top:2px solid #cfdae1}
+
+/* 料金：背景色・上の太線をやめ、フォントは本文と同じ。文字の上下位置をそろえる */
+.theme-medical .home-pricing{background:#fff}
+.theme-medical .home-plan-grid article{background:#fff;border:1px solid #e3e8eb;border-top:1px solid #e3e8eb}
+.theme-medical :is(.menu-course-price,.home-plan-amount span,.home-plan-amount){font-family:var(--med-sans);font-variant-numeric:normal;font-feature-settings:normal}
+.theme-medical .menu-course-price-row{align-items:baseline}
+.theme-medical .menu-course-price,.theme-medical .menu-course-tax{line-height:1.6!important}
+.theme-medical .home-plan-amount{align-items:baseline}
+
+.theme-medical .home-plan-grid article{border:0!important}
+.theme-medical .home-plan-grid{border-block-color:#e3e8eb}
