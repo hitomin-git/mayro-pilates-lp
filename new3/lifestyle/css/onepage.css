@@ -71,4 +71,4 @@ body details.op-policy[open]>div{display:block}
 #mobile-nav .mobile-nav-links>a>span{color:#333;font-size:16px;line-height:1}
 #mobile-nav .mobile-nav-links>a:hover>p,#mobile-nav .mobile-nav-links>a:hover>span{color:#fffef2}
 @media(max-width:767px){#mobile-nav .mobile-nav-links>a{padding:16px 20px}}
-body details.price-more>summary{display:none}
+body details.price-more>summary{display:none!important}
