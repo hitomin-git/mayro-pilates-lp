@@ -1,6 +1,6 @@
 @font-face{font-family:"Mayro Roman";src:url(../fonts/mayro-roman.otf) format("opentype");font-display:swap}
 *{box-sizing:border-box}
-:root{--paper:#faf8f4;--ink:#2e2825;--sub:#6f625b;--line:#cfc5ba;--serif:"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;--sans:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;--head:72px;--roman:"Cormorant Garamond","Noto Serif JP","Yu Mincho",serif}
+:root{--paper:#faf8f4;--ink:#2e2825;--sub:#6f625b;--line:#cfc5ba;--serif:"Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif;--sans:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;--head:72px;--roman:"Cormorant Garamond","Shippori Mincho","Yu Mincho",serif}
 html{scroll-behavior:smooth;scroll-padding-top:var(--head)}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:clamp(15px,1.25vw,18px);line-height:1.95}
 a{color:inherit;text-decoration:none}
