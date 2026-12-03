@@ -1,0 +1,65 @@
+/* 1ページ化で追加したセクション（スタッフ／料金の開閉／FAQ／プライバシー） */
+html{scroll-behavior:smooth}
+.op-body{width:1440px;max-width:100%;padding:56px 40px 0;margin:0 auto}
+.op-narrow{max-width:900px}
+.op-lead{max-width:44em;font-size:16px;line-height:2.1;letter-spacing:.04em;margin:0 0 56px}
+.op-staff,.op-faq{padding-block:101px 40px}
+.op-person{display:grid;grid-template-columns:minmax(220px,36%) 1fr;gap:clamp(28px,6vw,80px);align-items:start;padding-bottom:72px}
+.op-person+.op-person{padding-top:56px;border-top:1px solid #8885}
+.op-photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;display:block}
+.op-name{font-size:clamp(28px,3.4vw,44px);font-weight:400;letter-spacing:.06em;margin:0 0 14px;line-height:1.2}
+.op-meta{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.op-meta li{border:1px solid #8886;padding:2px 14px;font-size:13px;border-radius:999px;letter-spacing:.06em}
+.op-bio{font-size:16px;line-height:2.1;letter-spacing:.04em;margin:0 0 24px;max-width:36em}
+.op-lists{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:6px;padding:22px 26px;background:var(--med-accent-soft,#f1ece6)}
+.op-lists h4{margin:0 0 8px;font-size:13px;letter-spacing:.14em;font-weight:500;color:var(--med-accent,#6b4a52)}
+.op-lists ul{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.95}
+.op-lists li:before{content:"・"}
+.op-qa{border-bottom:1px solid #8886}
+.op-qa summary{cursor:pointer;list-style:none;padding:16px 36px 16px 0;position:relative;font-size:16px;line-height:1.7}
+.op-qa summary::-webkit-details-marker{display:none}
+.op-qa summary span:before{content:"Q.";margin-right:.7em;opacity:.55}
+.op-qa summary:after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:300}
+.op-qa[open] summary:after{content:"−"}
+.op-qa p{margin:0;padding:0 0 20px 2em;font-size:15px;line-height:2;color:#4a4440}
+.op-person .op-qa:first-of-type{border-top:1px solid #8886}
+
+/* 料金：「詳しくはこちら」で開く */
+.price-lead{text-align:center;font-size:16px;line-height:2;letter-spacing:.05em;margin:0 0 28px}
+.price-more>summary{list-style:none;cursor:pointer;display:table;margin:0 auto;padding:0 2px 6px;border-bottom:1px solid currentColor;font-size:16px;letter-spacing:.1em}
+.price-more>summary::-webkit-details-marker{display:none}
+.price-more>summary i{display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg) translateY(-3px);margin-left:12px;transition:transform .25s}
+.price-more[open]>summary i{transform:rotate(-135deg) translateY(-2px)}
+.price-more .t-open,.price-more[open] .t-closed{display:none}
+.price-more[open] .t-open{display:inline}
+.price-more .home-plan-grid{margin-top:44px}
+.home-plan-desc{margin:12px 0 0;font-size:13px;line-height:1.9;color:#5a5250;letter-spacing:.03em}
+
+/* プライバシーポリシー */
+.op-privacy{width:1000px;max-width:100%;margin:0 auto;padding:40px 40px 80px}
+.op-policy summary{cursor:pointer;display:table;margin:0 auto;font-size:14px;letter-spacing:.1em;border-bottom:1px solid currentColor;padding-bottom:3px}
+.op-policy-body{margin-top:32px;font-size:14px;line-height:2;color:#4a4440}
+.op-policy-body h3{font-size:16px;font-weight:500;margin:28px 0 6px}
+.op-policy-body p{margin:0 0 8px}
+
+@media(max-width:760px){
+  .op-body{padding:36px 20px 0}
+  .op-staff,.op-faq{padding-block:64px 24px}
+  .op-person{grid-template-columns:1fr;padding-bottom:48px}
+  .op-photo{max-width:380px}
+  .op-lists{grid-template-columns:1fr}
+  .op-privacy{padding:24px 20px 64px}
+}
+
+/* base.css の「details の子は display:flex」「summary は幅100%」を打ち消す */
+body details.price-more>summary{width:fit-content;margin:0 auto;justify-content:center;gap:0}
+body details.price-more[open]>.home-plan-grid{display:grid}
+body details.price-more[open]>p{display:block}
+body details.op-qa>summary{width:100%;justify-content:flex-start;gap:0;align-items:flex-start}
+body details.op-qa[open]>p{display:block}
+body details.op-policy>summary{width:fit-content;margin:0 auto;gap:0}
+body details.op-policy[open]>div{display:block}
+@media(max-width:760px){.home-plan-grid{grid-template-columns:1fr 1fr}}
+
+/* PCでもある程度の幅でハンバーガーに切り替える */
+@media(max-width:1280px){.desktop-nav{display:none!important}.menu-toggle{display:flex!important}}
