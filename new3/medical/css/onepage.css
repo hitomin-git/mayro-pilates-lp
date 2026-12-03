@@ -63,3 +63,11 @@ body details.op-policy[open]>div{display:block}
 
 /* PCでもある程度の幅でハンバーガーに切り替える */
 @media(max-width:1280px){.desktop-nav{display:none!important}.menu-toggle{display:flex!important}}
+
+/* ハンバーガーメニュー：1ページ構成のリンク（concept〜access） */
+#mobile-nav .mobile-nav-links>a{display:flex;align-items:center;justify-content:space-between;flex-direction:row;width:100%;padding:28px 30px;border-bottom:1px solid #333}
+#mobile-nav .mobile-nav-links>a:hover{background:#333}
+#mobile-nav .mobile-nav-links>a>p{margin:0;padding:0;color:#333;font-family:'Cormorant Garamond','Shippori Mincho',Georgia,serif;font-size:24px;font-weight:500;letter-spacing:.04em;line-height:1;text-align:left}
+#mobile-nav .mobile-nav-links>a>span{color:#333;font-size:24px;line-height:1}
+#mobile-nav .mobile-nav-links>a:hover>p,#mobile-nav .mobile-nav-links>a:hover>span{color:#fffef2}
+@media(max-width:767px){#mobile-nav .mobile-nav-links>a{padding:22px 20px}}
