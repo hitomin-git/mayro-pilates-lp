@@ -74,4 +74,4 @@ body details.op-policy[open]>div{display:block}
 body details.price-more>summary{display:none!important}
 
 /* 英字・数字だけの要素は Cormorant Garamond、日本語を含む文は日本語の書体 */
-body :is(.op-name,.en,.flow-step-number,.access-hours-value,.site-footer-copyright,.site-footer-social-label,.site-footer-social-instagram-label,.site-footer-social-line-label,.mobile-nav-footer-social-label,.mobile-nav-footer-instagram,.mobile-nav-footer-line,[class*="site-footer-nav-"],.home-plan-amount span){font-family:'Cormorant Garamond','Shippori Mincho',Georgia,serif}
+body :is(.op-name,.en,.flow-step-number,.access-hours-value,.site-footer-copyright,.site-footer-social-label,.site-footer-social-instagram-label,.site-footer-social-line-label,.mobile-nav-footer-social-label,.mobile-nav-footer-instagram,.mobile-nav-footer-line,[class*="site-footer-nav-"]){font-family:'Cormorant Garamond','Shippori Mincho',Georgia,serif}
