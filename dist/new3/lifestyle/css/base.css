@@ -8,11 +8,11 @@
   --s-color-bf931cba: #EEEEEE;
   --s-color-e6a33e85: #bd1432;
   --s-color-18b6132d: linear-gradient(rgba(255, 255, 255, 0), rgb(255, 255, 255));
-  --s-font-ad9deb87: Lato;
-  --s-font-c6ad36d1: 'Noto Sans JP';
+  --s-font-ad9deb87: 'Cormorant Garamond',Lato;
+  --s-font-c6ad36d1: 'Cormorant Garamond','Noto Sans JP';
   --s-font-968c398e: 'Cormorant Garamond','Shippori Mincho';
-  --s-font-6c8feba7: 'Noto Sans';
-  --s-font-18a4fdad: 'Shippori Mincho',YuMincho,'Yu Mincho','游明朝体';
+  --s-font-6c8feba7: 'Cormorant Garamond','Noto Sans';
+  --s-font-18a4fdad: 'Cormorant Garamond','Shippori Mincho',YuMincho,'Yu Mincho','游明朝体';
 }
 * {
   box-sizing: border-box;
@@ -24,9 +24,10 @@ html {
   scroll-padding-top: 130px;
 }
 body {
+  font-variant-numeric: lining-nums;
   color: #333;
   background: #fff;
-  font-family: 'Noto Sans JP','Yu Gothic',Meiryo,sans-serif;
+  font-family: 'Cormorant Garamond','Noto Sans JP','Yu Gothic',Meiryo,sans-serif;
   font-size: 16px;
   line-height: 1;
 }
@@ -160,7 +161,7 @@ dialog nav {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  font: 28px Georgia,serif;
+  font: 28px 'Cormorant Garamond','Shippori Mincho',Georgia,serif;
   padding: 20px;
 }
 dialog>button {
@@ -337,7 +338,7 @@ body>.node {
   border: 1px solid #e4e8d7;
   border-radius: 999px;
   box-shadow: 0 2px 8px #0002;
-  font-family: 'Shippori Mincho','Yu Mincho',serif;
+  font-family: 'Cormorant Garamond','Shippori Mincho','Yu Mincho',serif;
   font-size: 19px;
   font-weight: 400;
   letter-spacing: .02em;
@@ -345,7 +346,7 @@ body>.node {
   white-space: nowrap;
 }
 .booking-button span {
-  font: 26px Arial,sans-serif;
+  font: 26px 'Cormorant Garamond',Arial,sans-serif;
 }
 .header-actions .booking-button {
   font-size: 15px;
@@ -382,7 +383,7 @@ body #mobile-nav {
 #mobile-nav nav {
   gap: 0;
   padding: 0 20px;
-  font: 16px 'Noto Sans JP',sans-serif;
+  font: 16px 'Cormorant Garamond','Noto Sans JP',sans-serif;
 }
 #mobile-nav nav a {
   display: flex;
@@ -393,7 +394,7 @@ body #mobile-nav {
   border-bottom: 1px solid #3332;
 }
 #mobile-nav nav small {
-  font: 14px Georgia,serif;
+  font: 14px 'Cormorant Garamond','Shippori Mincho',Georgia,serif;
   color: #777;
 }
 .menu-info {
@@ -686,7 +687,7 @@ body #mobile-nav {
   align-items: center;
   gap: 8px;
   min-height: 44px;
-  font: 14px Georgia,serif;
+  font: 14px 'Cormorant Garamond','Shippori Mincho',Georgia,serif;
   white-space: nowrap;
 }
 .staff-booking {
@@ -1093,7 +1094,7 @@ body .menu-tabs.node>a:hover {
   font-size: 12px;
 }
 .home-plan-amount span {
-  font: 32px/1.4 Georgia,serif;
+  font: 32px/1.4 'Cormorant Garamond','Shippori Mincho',Georgia,serif;
 }
 .home-plan-tax {
   font-size: 11px;
@@ -1298,7 +1299,7 @@ body .menu-tabs.node>a:hover {
   border: 0;
   box-shadow: 0 3px 0 #04a147;
   color: #fff;
-  font-family: 'Noto Sans JP','Yu Gothic',sans-serif;
+  font-family: 'Cormorant Garamond','Noto Sans JP','Yu Gothic',sans-serif;
   font-size: 16px;
   font-weight: 700;
   line-height: 1.35;
