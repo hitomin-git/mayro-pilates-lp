@@ -1094,7 +1094,7 @@ body .menu-tabs.node>a:hover {
   font-size: 12px;
 }
 .home-plan-amount span {
-  font: 32px/1.4 'Cormorant Garamond','Shippori Mincho',Georgia,serif;
+  font: 32px/1.4 'Noto Sans JP','Yu Gothic',sans-serif;
 }
 .home-plan-tax {
   font-size: 11px;
