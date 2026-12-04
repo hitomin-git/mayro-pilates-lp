@@ -107,3 +107,19 @@ body details.op-qa[open]>p{display:block;width:auto;min-width:0;max-width:100%;b
 body details.op-qa>summary{box-sizing:border-box;max-width:100%}
 body details.op-qa>summary>span{display:block;padding-left:1.9em;text-indent:-1.9em}
 body .op-qa summary span:before{display:inline-block;width:1.9em;margin-right:0;text-indent:0}
+
+/* フッター：全幅で同じ構成（写真→ロゴ＋ナビ→コピーライト＋Privacy Policy）。写真がロゴに重ならないようにする */
+body .site-footer{overflow:hidden}
+body .site-footer-photo{position:relative;overflow:hidden}
+body .site-footer-photo-row{height:clamp(220px,36vw,520px);overflow:hidden}
+body .site-footer-main{width:100%;max-width:1440px;height:auto;margin:0 auto;padding:48px clamp(20px,4vw,56px) 32px;flex-direction:row;flex-wrap:nowrap;align-items:flex-start;justify-content:space-between;gap:32px;position:relative;z-index:1}
+body .site-footer-brand-col{margin:0;padding:0;max-width:none;width:auto;flex:none}
+body .site-footer-logo{width:clamp(170px,22vw,260px);height:auto}
+body .site-footer-bottom{width:100%;max-width:1440px;height:auto;margin:0 auto;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding:20px clamp(20px,4vw,56px);border-top:1px solid #ffffff22;position:relative;z-index:1}
+body .site-footer-privacy-link{font-family:'Cormorant Garamond','Shippori Mincho',Georgia,serif;color:#ffffffb3;font-size:13px;font-weight:400;letter-spacing:.06em;padding:0;margin:0;line-height:1.6}
+body .site-footer-privacy-link:hover{opacity:.7}
+body .site-footer-copyright{text-align:left}
+@media(max-width:900px){
+  body .site-footer-main{flex-direction:column;align-items:stretch;gap:28px;padding:36px 24px 8px}
+  body .site-footer-bottom{padding:20px 24px 92px}
+}
