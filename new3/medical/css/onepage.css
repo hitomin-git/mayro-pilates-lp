@@ -81,3 +81,22 @@ body details.price-more>summary{display:none!important}
   .home-plan-amount span{font-size:24px}
   .home-plan-grid h3{font-size:15px}
 }
+
+/* フッター：1ページ構成のリンク（concept〜access）の見た目と、スマホ・タブレットのレイアウト */
+body .site-footer-nav a{color:#fff;font-size:16px;font-weight:400;line-height:1.8;padding:6px 8px;margin:0;text-align:left;width:auto}
+body .site-footer-nav a:hover{opacity:.7}
+@media(max-width:900px){
+  body .site-footer-photo-row{height:clamp(200px,52vw,360px)}
+  body .site-footer-main{width:100%;height:auto;padding:36px 24px 8px;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:28px}
+  body .site-footer-brand-col{margin:0;padding:0;max-width:100%;width:100%;flex:none;gap:14px}
+  body .site-footer-logo-wrap{width:auto;max-width:100%}
+  body .site-footer-links-col{width:100%;flex-direction:column;align-items:stretch;gap:24px}
+  body .site-footer-social-wrap{align-items:flex-start}
+  body .site-footer-social{flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 22px}
+  body .site-footer-social-label{width:100%}
+  body .site-footer-nav{width:100%;max-width:100%;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 16px;padding-top:20px;border-top:1px solid #ffffff33}
+  body .site-footer-bottom{width:100%;padding:20px 24px 92px;align-items:flex-start;border-top:1px solid #ffffff22}
+  body .site-footer-copyright{text-align:left}
+}
+body .site-footer-nav a{font-family:'Cormorant Garamond','Shippori Mincho',Georgia,serif;font-weight:500;letter-spacing:.04em}
+@media(max-width:900px){body .site-footer-social-label{text-align:left;padding:0;margin:0;color:#ffffffb3}}
