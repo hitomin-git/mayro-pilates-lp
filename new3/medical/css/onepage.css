@@ -72,3 +72,12 @@ body details.op-policy[open]>div{display:block}
 #mobile-nav .mobile-nav-links>a:hover>p,#mobile-nav .mobile-nav-links>a:hover>span{color:#fffef2}
 @media(max-width:767px){#mobile-nav .mobile-nav-links>a{padding:16px 20px}}
 body details.price-more>summary{display:none!important}
+
+/* スマホ：横幅からはみ出さないよう、長い語は折り返し、料金の文字を少し小さく */
+@media(max-width:480px){
+  html,body{overflow-x:clip}
+  p,h1,h2,h3,li,a,summary,span,em,small{overflow-wrap:anywhere}
+  .home-plan-amount{white-space:normal;flex-wrap:wrap;gap:4px 8px}
+  .home-plan-amount span{font-size:24px}
+  .home-plan-grid h3{font-size:15px}
+}
