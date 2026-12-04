@@ -1,7 +1,7 @@
 /* 1ページ化で追加したセクション（スタッフ／料金の開閉／FAQ／プライバシー） */
 html{scroll-behavior:smooth}
 .op-body{width:1440px;max-width:100%;padding:56px 40px 0;margin:0 auto}
-.op-narrow{max-width:900px}
+.op-narrow{max-width:min(900px,100%)}
 .op-lead{max-width:44em;font-size:16px;line-height:2.1;letter-spacing:.04em;margin:0 0 56px}
 .op-staff,.op-faq{padding-block:101px 40px}
 .op-person{display:grid;grid-template-columns:minmax(220px,36%) 1fr;gap:clamp(28px,6vw,80px);align-items:start;padding-bottom:72px}
@@ -100,3 +100,10 @@ body .site-footer-nav a:hover{opacity:.7}
 }
 body .site-footer-nav a{font-family:'Cormorant Garamond','Shippori Mincho',Georgia,serif;font-weight:500;letter-spacing:.04em}
 @media(max-width:900px){body .site-footer-social-label{text-align:left;padding:0;margin:0;color:#ffffffb3}}
+
+/* FAQ：回答文が画面の横幅からはみ出さないように */
+body details.op-qa{display:block;width:100%;min-width:0;max-width:100%}
+body details.op-qa[open]>p{display:block;width:auto;min-width:0;max-width:100%;box-sizing:border-box;white-space:normal;overflow-wrap:anywhere;word-break:normal;padding:0 8px 20px 2em}
+body details.op-qa>summary{box-sizing:border-box;max-width:100%}
+body details.op-qa>summary>span{display:block;padding-left:1.9em;text-indent:-1.9em}
+body .op-qa summary span:before{display:inline-block;width:1.9em;margin-right:0;text-indent:0}
