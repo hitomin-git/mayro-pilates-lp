@@ -129,3 +129,6 @@ body .site-footer-copyright{text-align:left}
 
 /* ヒーロー2枚目（hero-24）は人物が左寄りなので、切り抜き位置を左に寄せる */
 .hero-image[data-image$="hero-24.jpg"]::before{background-position:23% 20%}
+
+/* Flowの写真：タオルとボトルが切れない縦横比にそろえる */
+#flow .flow-step-photo{aspect-ratio:8/7}
