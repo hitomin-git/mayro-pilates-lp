@@ -128,4 +128,4 @@ body .site-footer-copyright{text-align:left}
 #flow .flow-step-photo{aspect-ratio:8/7}
 .concept-photo::before{background-position:50% 15%}
 @media(max-width:767px){.hero-image[data-image$="hero-40.jpg"]::before{background-position:75% center}}
-@media(max-width:767px){.hero-image[data-image$="hero-13.jpg"]::before{background-position:38% center}}
+@media(max-width:767px){.hero-image[data-image$="hero-13.jpg"]::before{background-position:73% center}}
