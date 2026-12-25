@@ -194,3 +194,31 @@ body #mobile-nav,#mobile-nav .mobile-nav-panel,#mobile-nav .mobile-nav-close-row
 @keyframes menu-soft-up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#mobile-nav,#mobile-nav *{animation:none!important}}
 #mobile-nav button[data-menu=close]{font-family:sans-serif;font-weight:200!important}
+
+/* お客様の声：スマホは縦に長くなりすぎない大きさにする */
+@media(max-width:767px){
+  #review .review-card .review-card-body{font-size:13px!important;line-height:1.8}
+  #review .review-card .review-card-quote{font-size:14px!important}
+  #review .review-card .review-card-meta{font-size:12px!important}
+  #review .review-card .review-card-tag{font-size:11px!important}
+}
+/* メニューの動き：上からなめらかに開き、同じ道を戻って閉じる */
+#mobile-nav[open]{animation:menu-reveal .5s cubic-bezier(.32,.72,0,1) both}
+#mobile-nav.is-closing{animation:menu-hide .36s cubic-bezier(.4,0,.2,1) both}
+#mobile-nav[open] .mobile-nav-links>*,#mobile-nav[open] .mobile-nav-links>:nth-child(n),#mobile-nav[open] .mobile-nav-links>.menu-booking-row{animation:menu-settle .55s .08s cubic-bezier(.32,.72,0,1) both}
+#mobile-nav.is-closing .mobile-nav-links{opacity:0;transition:opacity .18s ease}
+@keyframes menu-reveal{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes menu-hide{from{clip-path:inset(0 0 0 0);opacity:1}to{clip-path:inset(0 0 100% 0);opacity:.6}}
+@keyframes menu-settle{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+/* 閉じるボタン：二本線が交差して×になる */
+#mobile-nav button[data-menu=close]{position:relative;font-size:0!important}
+#mobile-nav button[data-menu=close]::before,#mobile-nav button[data-menu=close]::after{content:"";position:absolute;left:50%;top:50%;width:24px;height:1px;margin-left:-12px;background:#333}
+#mobile-nav[open] button[data-menu=close]::before{animation:menu-x1 .45s cubic-bezier(.32,.72,0,1) both}
+#mobile-nav[open] button[data-menu=close]::after{animation:menu-x2 .45s cubic-bezier(.32,.72,0,1) both}
+@keyframes menu-x1{from{transform:translateY(-4px)}to{transform:rotate(45deg)}}
+@keyframes menu-x2{from{transform:translateY(4px)}to{transform:rotate(-45deg)}}
+@media(prefers-reduced-motion:reduce){
+  #mobile-nav,#mobile-nav *,#mobile-nav *::before,#mobile-nav *::after{animation:none!important}
+  #mobile-nav button[data-menu=close]::before{transform:rotate(45deg)}
+  #mobile-nav button[data-menu=close]::after{transform:rotate(-45deg)}
+}
