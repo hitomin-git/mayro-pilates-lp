@@ -130,3 +130,5 @@ body .site-footer-copyright{text-align:left}
 @media(max-width:767px){.hero-image[data-image$="hero-40.jpg"]::before{background-position:75% center}}
 @media(max-width:767px){.hero-image[data-image$="hero-13.jpg"]::before{background-position:73% center}}
 @media(max-width:767px){.hero-image[data-image$="hero-45.jpg"]::before{background-position:58% center}}
+/* PC：顔が切れないよう、写真の上側を見せる */
+@media(min-width:768px){.hero-image[data-image$="hero-13.jpg"]::before{background-position:center top}.hero-image[data-image$="hero-45.jpg"]::before{background-position:center 20%}}
