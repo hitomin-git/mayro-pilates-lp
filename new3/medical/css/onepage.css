@@ -159,3 +159,5 @@ body .site-footer-copyright{text-align:left}
   #price .home-plan-grid h3{font-size:17px!important}
   .op-qa p{font-size:15px!important}
 }
+/* 流れの見出しの上の線をなくす */
+.theme-medical #flow .flow-step-title{border-top:0;padding-top:0}
