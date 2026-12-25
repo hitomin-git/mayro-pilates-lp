@@ -127,8 +127,6 @@ body .site-footer-copyright{text-align:left}
   body .site-footer-bottom{padding:20px 24px 92px}
 }
 
-/* ヒーロー2枚目（hero-24）は人物が左寄りなので、切り抜き位置を左に寄せる */
-.hero-image[data-image*="hero-24.jpg"]::before{background-position:23% 20%}
 
 /* Flowの写真：タオルとボトルが切れない縦横比にそろえる */
 #flow .flow-step-photo{aspect-ratio:8/7}
@@ -222,3 +220,16 @@ body #mobile-nav,#mobile-nav .mobile-nav-panel,#mobile-nav .mobile-nav-close-row
   #mobile-nav button[data-menu=close]::before{transform:rotate(45deg)}
   #mobile-nav button[data-menu=close]::after{transform:rotate(-45deg)}
 }
+/* ヒーロー：スマホは人物が入る位置で切り抜く */
+@media(max-width:767px){
+  .hero-image[data-image*="hero-04-51.jpg"]::before{background-position:14% 30%}
+  .hero-image[data-image*="hero-04-43.jpg"]::before{background-position:26% 30%}
+  .hero-image[data-image*="hero-04-34.jpg"]::before{background-position:92% 30%}
+  .hero-image[data-image*="hero-04-23.jpg"]::before{background-position:30% 30%}
+}
+/* メニューの動きをゆっくりに */
+#mobile-nav[open]{animation-duration:.8s}
+#mobile-nav.is-closing{animation-duration:.55s}
+#mobile-nav[open] .mobile-nav-links>*,#mobile-nav[open] .mobile-nav-links>:nth-child(n),#mobile-nav[open] .mobile-nav-links>.menu-booking-row{animation-duration:.9s;animation-delay:.15s}
+#mobile-nav.is-closing .mobile-nav-links{transition-duration:.3s}
+#mobile-nav[open] button[data-menu=close]::before,#mobile-nav[open] button[data-menu=close]::after{animation-duration:.7s}

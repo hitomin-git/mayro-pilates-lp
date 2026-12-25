@@ -169,3 +169,6 @@ header nav a:hover{opacity:.6}
 }
 @keyframes menu-soft{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#site-nav.is-open{animation:none}.nav-toggle span{transition:none}}
+/* メニューの動きをゆっくりに */
+@media(max-width:760px){#site-nav.is-open{animation-duration:.65s}}
+.nav-toggle span{transition-duration:.55s,.4s}
