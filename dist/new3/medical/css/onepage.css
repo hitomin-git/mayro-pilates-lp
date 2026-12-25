@@ -228,3 +228,9 @@ body #mobile-nav,#mobile-nav .mobile-nav-panel,#mobile-nav .mobile-nav-close-row
   #mobile-nav button[data-menu=close]::before{transform:rotate(45deg)}
   #mobile-nav button[data-menu=close]::after{transform:rotate(-45deg)}
 }
+/* メニューの動きをゆっくりに */
+#mobile-nav[open]{animation-duration:.8s}
+#mobile-nav.is-closing{animation-duration:.55s}
+#mobile-nav[open] .mobile-nav-links>*,#mobile-nav[open] .mobile-nav-links>:nth-child(n),#mobile-nav[open] .mobile-nav-links>.menu-booking-row{animation-duration:.9s;animation-delay:.15s}
+#mobile-nav.is-closing .mobile-nav-links{transition-duration:.3s}
+#mobile-nav[open] button[data-menu=close]::before,#mobile-nav[open] button[data-menu=close]::after{animation-duration:.7s}

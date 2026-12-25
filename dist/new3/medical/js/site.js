@@ -1,7 +1,7 @@
 document.querySelectorAll('details summary').forEach(summary=>summary.setAttribute('aria-label',(summary.querySelector('.question-copy')||summary).textContent.trim()));
 const dialog=document.querySelector('#mobile-nav');
 let menuTimer,menuClosing;
-function closeMenu(){if(!dialog.open)return Promise.resolve();if(menuClosing)return menuClosing;dialog.classList.add('is-closing');menuClosing=new Promise(resolve=>{menuTimer=setTimeout(()=>{dialog.close();dialog.classList.remove('is-closing');menuClosing=null;resolve()},matchMedia('(prefers-reduced-motion:reduce)').matches?0:360)});return menuClosing;}
+function closeMenu(){if(!dialog.open)return Promise.resolve();if(menuClosing)return menuClosing;dialog.classList.add('is-closing');menuClosing=new Promise(resolve=>{menuTimer=setTimeout(()=>{dialog.close();dialog.classList.remove('is-closing');menuClosing=null;resolve()},matchMedia('(prefers-reduced-motion:reduce)').matches?0:560)});return menuClosing;}
 document.querySelectorAll('[data-menu="open"],button[aria-label="menu"]').forEach(button=>button.addEventListener('click',event=>{event.preventDefault();clearTimeout(menuTimer);dialog.classList.remove('is-closing');dialog.showModal();dialog.querySelector('.mobile-nav-panel').scrollTop=0}));
 document.querySelector('[data-menu="close"]').addEventListener('click',closeMenu);
 dialog.addEventListener('cancel',e=>{e.preventDefault();closeMenu()});
