@@ -128,11 +128,11 @@ body .site-footer-copyright{text-align:left}
 }
 
 /* ヒーロー2枚目（hero-24）は人物が左寄りなので、切り抜き位置を左に寄せる */
-.hero-image[data-image$="hero-24.jpg"]::before{background-position:23% 20%}
+.hero-image[data-image*="hero-24.jpg"]::before{background-position:23% 20%}
 
 /* Flowの写真：タオルとボトルが切れない縦横比にそろえる */
 #flow .flow-step-photo{aspect-ratio:8/7}
 /* 横スクロールの縦写真（22）は顔が入る位置で切り抜く */
-.gallery-image[data-image$="gallery-03-22.jpg"]::before{background-position:center 35%}
+.gallery-image[data-image*="gallery-03-22.jpg"]::before{background-position:center 35%}
 /* Flowの番号を黒い四角の中央にそろえる */
 #flow .flow-step-badge>.flow-step-number{display:flex;align-items:center;justify-content:center;margin:0;padding:0;line-height:1;font-variant-numeric:lining-nums}
