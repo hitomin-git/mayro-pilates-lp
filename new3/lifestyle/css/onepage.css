@@ -223,9 +223,7 @@ body #mobile-nav,#mobile-nav .mobile-nav-panel,#mobile-nav .mobile-nav-close-row
 /* ヒーロー：スマホは人物が入る位置で切り抜く */
 @media(max-width:767px){
   .hero-image[data-image*="hero-04-51.jpg"]::before{background-position:14% 30%}
-  .hero-image[data-image*="hero-04-43.jpg"]::before{background-position:26% 30%}
   .hero-image[data-image*="hero-04-34.jpg"]::before{background-position:92% 30%}
-  .hero-image[data-image*="hero-04-23.jpg"]::before{background-position:30% 30%}
 }
 /* メニューの動きをゆっくりに */
 #mobile-nav[open]{animation-duration:.8s}
@@ -236,5 +234,9 @@ body #mobile-nav,#mobile-nav .mobile-nav-panel,#mobile-nav .mobile-nav-close-row
 /* ヒーロー：パソコンは頭や顔が切れない位置にする */
 @media(min-width:768px){
   .hero-image[data-image*="hero-04-51.jpg"]::before{background-position:center top}
-  .hero-image[data-image*="hero-04-23.jpg"]::before{background-position:center bottom}
+}
+/* 8・9は縦写真。パソコンでは左右の壁とカーテンを足した横長版を使う */
+@media(min-width:768px){
+  .hero-image[data-image*="hero-04-8.jpg"]::before{background-image:url("../assets/hero-04-8-wide.jpg?v=9846a378")!important;background-position:center top}
+  .hero-image[data-image*="hero-04-9.jpg"]::before{background-image:url("../assets/hero-04-9-wide.jpg?v=835f7362")!important;background-position:center top}
 }
