@@ -1,16 +1,12 @@
-const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+// トップの動画：表示したらすぐ再生する。端末に止められた場合は、最初の操作や画面復帰で再開する
 const video = document.querySelector('.hero-video');
-const toggle = document.querySelector('#film-toggle');
-function sync(){
-  const playing = !video.paused;
-  toggle.setAttribute('aria-label', playing ? '一時停止' : '再生');
-  toggle.firstElementChild.textContent = playing ? 'Ⅱ' : '▶';
-}
-if (reduceMotion.matches) video.removeAttribute('autoplay');
-video.addEventListener('play', sync);
-video.addEventListener('pause', sync);
-toggle.addEventListener('click', () => { video.paused ? video.play().catch(()=>{}) : video.pause(); });
-sync();
+video.muted = true;
+const play = () => { if (video.paused) video.play().catch(()=>{}); };
+play();
+video.addEventListener('canplay', play);
+addEventListener('pageshow', play);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) play(); });
+['touchstart','pointerdown','scroll','keydown'].forEach(type => addEventListener(type, play, {passive:true}));
 
 const navToggle = document.querySelector('.nav-toggle');
 const siteNav = document.getElementById('site-nav');
