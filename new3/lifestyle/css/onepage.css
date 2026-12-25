@@ -157,3 +157,40 @@ body .site-footer-copyright{text-align:left}
   #price .home-plan-grid h3{font-size:17px!important}
   .op-qa p{font-size:15px!important}
 }
+
+/* ハンバーガーメニュー：見出しの位置をそろえ、線と色を控えめに、ふわっと表示 */
+body #mobile-nav,#mobile-nav .mobile-nav-panel,#mobile-nav .mobile-nav-close-row{background:#fffefa}
+#mobile-nav .mobile-nav-inner{background:transparent}
+#mobile-nav .mobile-nav-panel{box-shadow:none;padding-top:64px}
+#mobile-nav .mobile-nav-close-row{height:64px;padding:0 20px;border-bottom:1px solid #0000000f;animation:none}
+#mobile-nav .mobile-nav-close-brand-link{margin:0;height:auto;justify-content:center}
+#mobile-nav [data-menu=close]{width:32px;height:36px;font-size:30px;font-weight:200;color:#333;background:none;border:0;border-radius:50%;outline:none}
+#mobile-nav [data-menu=close]:focus-visible{background:#0000000a}
+#mobile-nav .mobile-nav-links{display:flex;flex-direction:column;padding:8px 28px 0;margin:0;max-width:100%}
+#mobile-nav .mobile-nav-links>a{padding:19px 2px;border-bottom:1px solid #00000012;background:none}
+#mobile-nav .mobile-nav-links>a:hover{background:none}
+#mobile-nav .mobile-nav-links>a>p,#mobile-nav .mobile-nav-links>a:hover>p{color:#333;font-size:17px}
+#mobile-nav .mobile-nav-links>a>span,#mobile-nav .mobile-nav-links>a:hover>span{color:#aaa;font-size:14px}
+#mobile-nav .menu-booking-row{order:9;width:100%;margin:28px 0 0;padding:0;border:0;background:none}
+#mobile-nav .menu-booking-row .booking-button{width:100%;margin:0;box-shadow:none}
+#mobile-nav .mobile-nav-footer{background:none;border:0;padding:28px 30px 40px;align-items:center}
+#mobile-nav .mobile-nav-footer-brand{display:none}
+#mobile-nav .mobile-nav-footer-social-wrap,#mobile-nav .mobile-nav-footer-social{width:100%;align-items:center;justify-content:center;margin:0;padding:0}
+#mobile-nav .mobile-nav-footer-social{display:flex;flex-direction:row;gap:28px}
+#mobile-nav .mobile-nav-footer-social-label{display:none}
+#mobile-nav .mobile-nav-footer-social a{color:#777;font-size:14px;letter-spacing:.08em;margin:0;padding:6px 0}
+#mobile-nav[open]{animation:menu-soft-in .35s ease both}
+#mobile-nav.is-closing{animation:menu-close .22s ease both}
+#mobile-nav[open] .mobile-nav-links>*{animation:menu-soft-up .5s cubic-bezier(.22,.8,.28,1) both}
+#mobile-nav .mobile-nav-links>a>*{animation:none}
+#mobile-nav[open] .mobile-nav-links>:nth-child(2){animation-delay:.04s}
+#mobile-nav[open] .mobile-nav-links>:nth-child(3){animation-delay:.08s}
+#mobile-nav[open] .mobile-nav-links>:nth-child(4){animation-delay:.12s}
+#mobile-nav[open] .mobile-nav-links>:nth-child(5){animation-delay:.16s}
+#mobile-nav[open] .mobile-nav-links>:nth-child(6){animation-delay:.2s}
+#mobile-nav[open] .mobile-nav-links>:nth-child(7){animation-delay:.24s}
+#mobile-nav[open] .mobile-nav-links>.menu-booking-row{animation-delay:.28s}
+@keyframes menu-soft-in{from{opacity:0}to{opacity:1}}
+@keyframes menu-soft-up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#mobile-nav,#mobile-nav *{animation:none!important}}
+#mobile-nav button[data-menu=close]{font-family:sans-serif;font-weight:200!important}
