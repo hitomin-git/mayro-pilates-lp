@@ -141,3 +141,10 @@ header nav a:hover{opacity:.6}
 /* アクセスの見出し：Lifestyleと同じ（小さな和文＋大きな Playfair の英字） */
 .access-head h2{font-family:var(--sans);font-size:18px;font-weight:400;letter-spacing:0;line-height:1.4;color:#333}
 .access-head p{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(44px,7vw,84px);font-weight:400;line-height:1.4;letter-spacing:0;color:#333}
+
+/* Lifestyleの縦写真：顔と腕が入る位置で切り抜き、ロゴは顔に重ならないよう下げる */
+.card.lifestyle .card-photo>img:first-child,.card.lifestyle .ex-photo img{object-position:50% 10%}
+.card.lifestyle .card-logo{top:80%}
+/* Medicalの縦写真も同じ位置決め */
+.card.medical .card-photo>img:first-child,.card.medical .ex-photo img{object-position:50% 10%}
+.card.medical .card-logo{top:80%}
