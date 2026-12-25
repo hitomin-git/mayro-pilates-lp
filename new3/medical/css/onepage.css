@@ -136,3 +136,6 @@ body .site-footer-copyright{text-align:left}
 #flow.flow{background:transparent}
 /* 流れの番号を四角の中央にそろえる */
 #flow .flow-step-badge>.flow-step-number{display:flex;align-items:center;justify-content:center;margin:0;padding:0;line-height:1;font-variant-numeric:lining-nums}
+/* お客様の声（1件はカードを中央に表示） */
+#review .review-single{display:flex;justify-content:center;padding:0 20px}
+#review .review-single .review-card{width:100%;max-width:760px;height:auto}
