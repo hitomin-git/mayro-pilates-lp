@@ -134,3 +134,5 @@ body .site-footer-copyright{text-align:left}
 @media(min-width:768px){.hero-image[data-image$="hero-13.jpg"]::before{background-position:center top}.hero-image[data-image$="hero-45.jpg"]::before{background-position:center 20%}}
 /* プログラムの流れは背景色なし（白） */
 #flow.flow{background:transparent}
+/* 流れの番号を四角の中央にそろえる */
+#flow .flow-step-badge>.flow-step-number{display:flex;align-items:center;justify-content:center;margin:0;padding:0;line-height:1;font-variant-numeric:lining-nums}
