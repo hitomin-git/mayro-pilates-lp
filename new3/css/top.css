@@ -142,7 +142,7 @@ header nav a:hover{opacity:.6}
 .access-head p{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(44px,7vw,84px);font-weight:400;line-height:1.4;letter-spacing:0;color:#333}
 
 /* Lifestyleの縦写真：顔と腕が入る位置で切り抜く */
-.card.lifestyle .card-photo>img:first-child,.card.lifestyle .ex-photo img{object-position:50% 20%}
+.card.lifestyle .card-photo>img:first-child,.card.lifestyle .ex-photo img{object-position:42% 50%}
 /* Medicalの縦写真も同じ位置決め */
 .card.medical .card-photo>img:first-child,.card.medical .ex-photo img{object-position:50% 10%}
 
