@@ -11,7 +11,7 @@
       '<img class="pc-logo" src="assets/logo.svg" alt="Mayro Pilates Studio" />' +
       '<span class="pc-badge">女性専用・完全マンツーマン</span>' +
       "<h2>自分の身体に合わせて整える<br />オーダーメイドの<br />マシンピラティス</h2>" +
-      "<p>赤坂・溜池山王駅 徒歩1分</p><p>朝8:30〜夜21:30営業</p>" +
+      "<p>赤坂・溜池山王駅 徒歩1分</p><p>朝10:00〜夜21:30営業</p>" +
       "</aside>" +
       '<div class="pc-phone"><iframe title="Mayro 無料体験のご案内" src="' +
       src +
