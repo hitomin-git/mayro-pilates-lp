@@ -123,3 +123,9 @@ body .site-footer-copyright{text-align:left}
   body .site-footer-main{flex-direction:column;align-items:stretch;gap:28px;padding:36px 24px 8px}
   body .site-footer-bottom{padding:20px 24px 92px}
 }
+
+/* 写真の切り抜き位置と縦横比 */
+#flow .flow-step-photo{aspect-ratio:8/7}
+.concept-photo::before{background-position:50% 15%}
+@media(max-width:767px){.hero-image[data-image$="hero-40.jpg"]::before{background-position:75% center}}
+@media(max-width:767px){.hero-image[data-image$="hero-13.jpg"]::before{background-position:38% center}}
