@@ -126,3 +126,6 @@ body .site-footer-copyright{text-align:left}
   body .site-footer-main{flex-direction:column;align-items:stretch;gap:28px;padding:36px 24px 8px}
   body .site-footer-bottom{padding:20px 24px 92px}
 }
+
+/* ヒーロー2枚目（hero-24）は人物が左寄りなので、切り抜き位置を左に寄せる */
+.hero-image[data-image$="hero-24.jpg"]::before{background-position:23% 20%}
