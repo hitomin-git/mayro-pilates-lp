@@ -1,0 +1,64 @@
+name: 2027-01-06 9:00 にHPを差し替える
+
+on:
+  schedule:
+    # 時刻はUTC。GitHubの定時実行は遅れることがあるので、早めに起動して9:00(JST)まで待つ
+    - cron: '17 21 5 1 *'
+    - cron: '17 22 5 1 *'
+    - cron: '17 23 5 1 *'
+    # 予備（上がすべて遅れた場合）
+    - cron: '17 0 6 1 *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 公開せずに確認だけする
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: release-20270106
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: 9:00(JST)まで待つ
+        if: env.DRY_RUN != 'true'
+        run: |
+          target=$(date -u -d '2027-01-06 00:00:00' +%s)
+          now=$(date -u +%s)
+          if [ $((now - target)) -gt 86400 ] || [ $((target - now)) -gt 12600 ]; then
+            echo "予定日ではないため中止します"; exit 1
+          fi
+          if [ "$now" -lt "$target" ]; then sleep $((target - now)); fi
+
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+
+      - name: 差し替えて公開する
+        run: |
+          if [ ! -d dist/new3 ]; then echo "差し替え済みです"; exit 0; fi
+          python3 scripts/release.py
+          if [ "$DRY_RUN" = "true" ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" -q .status
+            echo "確認のみ。公開内容は変えていません"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dist
+          git commit -qm "HPを新しいサイトに差し替え"
+          git push origin HEAD:master
+          git fetch origin gh-pages
+          git push origin "$(git commit-tree HEAD:dist -p origin/gh-pages -m 'Publish Mayro website: new site')":refs/heads/gh-pages
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" -q .status
