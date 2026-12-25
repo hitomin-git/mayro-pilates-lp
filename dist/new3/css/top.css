@@ -109,7 +109,7 @@ header nav a:hover{opacity:.6}
 
 /* ---- カードのホバー：写真が動いて説明が開く（2枚は横並び・同じ高さ） ---- */
 .card.lifestyle{--panel:#FFF7FC;--ink2:#392e35}
-.card.medical{--panel:#F2FFF5;--ink2:#28352d}
+.card.medical{--panel:#F9FFFA;--ink2:#28352d}
 .card{position:static}
 .card .ex{position:absolute;inset:0;z-index:2;display:grid;grid-template-columns:1fr 1fr;color:var(--ink2);visibility:hidden;pointer-events:none;overflow:hidden;transition:visibility 0s 620ms}
 .card .ex:before{content:"";position:absolute;inset:0;background:var(--panel);opacity:0;transition:opacity 470ms ease}
