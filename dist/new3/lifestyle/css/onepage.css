@@ -233,3 +233,8 @@ body #mobile-nav,#mobile-nav .mobile-nav-panel,#mobile-nav .mobile-nav-close-row
 #mobile-nav[open] .mobile-nav-links>*,#mobile-nav[open] .mobile-nav-links>:nth-child(n),#mobile-nav[open] .mobile-nav-links>.menu-booking-row{animation-duration:.9s;animation-delay:.15s}
 #mobile-nav.is-closing .mobile-nav-links{transition-duration:.3s}
 #mobile-nav[open] button[data-menu=close]::before,#mobile-nav[open] button[data-menu=close]::after{animation-duration:.7s}
+/* ヒーロー：パソコンは頭や顔が切れない位置にする */
+@media(min-width:768px){
+  .hero-image[data-image*="hero-04-51.jpg"]::before{background-position:center top}
+  .hero-image[data-image*="hero-04-23.jpg"]::before{background-position:center bottom}
+}
