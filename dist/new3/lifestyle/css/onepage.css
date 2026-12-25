@@ -132,3 +132,5 @@ body .site-footer-copyright{text-align:left}
 
 /* Flowの写真：タオルとボトルが切れない縦横比にそろえる */
 #flow .flow-step-photo{aspect-ratio:8/7}
+/* 横スクロールの縦写真（22）は顔が入る位置で切り抜く */
+.gallery-image[data-image$="gallery-03-22.jpg"]::before{background-position:center 35%}
