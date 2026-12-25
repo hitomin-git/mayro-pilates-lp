@@ -246,3 +246,9 @@ body #mobile-nav,#mobile-nav .mobile-nav-panel,#mobile-nav .mobile-nav-close-row
   .hero-slide:has(.hero-image[data-image*="hero-04-51.jpg"]) .hero-image{background-image:none!important}
   .hero-slide:has(.hero-image[data-image*="hero-04-51.jpg"]) .hero-fade{background-image:linear-gradient(rgba(23,50,36,.03),rgba(23,50,36,.05) 88%,#fff)!important}
 }
+/* スマホ：ロゴが目に重ならないように顔を上へ寄せる */
+@media(max-width:767px){
+  .hero-image[data-image*="hero-04-9.jpg"]::before,
+  .hero-image[data-image*="hero-04-8.jpg"]::before{background-size:auto 126%!important;background-position:50% 100%!important}
+  .hero-image[data-image*="hero-04-34.jpg"]::before{background-size:auto 118%!important;background-position:92% 100%!important}
+}
