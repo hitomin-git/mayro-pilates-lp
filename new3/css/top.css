@@ -145,3 +145,14 @@ header nav a:hover{opacity:.6}
 .card.lifestyle .card-photo>img:first-child,.card.lifestyle .ex-photo img{object-position:50% 3%}
 /* Medicalの縦写真も同じ位置決め */
 .card.medical .card-photo>img:first-child,.card.medical .ex-photo img{object-position:50% 10%}
+
+/* 文字サイズの見直し（小さい文字を読みやすい大きさに） */
+.foot-copy{font-size:13px}
+@media(max-width:760px){
+  .concept-text{font-size:15px}
+  .origin{font-size:15px}
+  .circle>span{font-size:11px}
+  .topics>li{font-size:14px}
+  .card-desc,.card-desc>p{font-size:15px}
+  dt{font-size:14px}
+}
