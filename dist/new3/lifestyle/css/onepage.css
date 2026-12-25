@@ -233,10 +233,16 @@ body #mobile-nav,#mobile-nav .mobile-nav-panel,#mobile-nav .mobile-nav-close-row
 #mobile-nav[open] button[data-menu=close]::before,#mobile-nav[open] button[data-menu=close]::after{animation-duration:.7s}
 /* ヒーロー：パソコンは頭や顔が切れない位置にする */
 @media(min-width:768px){
-  .hero-image[data-image*="hero-04-51.jpg"]::before{background-position:center top}
+  .hero-image[data-image*="hero-04-51.jpg"]::before{background-image:url("../assets/hero-04-51-wide.jpg?v=446ae882")!important;background-position:20% top}
 }
 /* 8・9は縦写真。パソコンでは左右の壁とカーテンを足した横長版を使う */
 @media(min-width:768px){
   .hero-image[data-image*="hero-04-8.jpg"]::before{background-image:url("../assets/hero-04-8-wide.jpg?v=9846a378")!important;background-position:center top}
   .hero-image[data-image*="hero-04-9.jpg"]::before{background-image:url("../assets/hero-04-9-wide.jpg?v=835f7362")!important;background-position:center top}
+}
+/* 51はポーズ（脚）が見えるように、パソコンでは下の白ぼかしを低くする */
+@media(min-width:768px){
+  .hero-slide:has(.hero-image[data-image*="hero-04-51.jpg"]),
+  .hero-slide:has(.hero-image[data-image*="hero-04-51.jpg"]) .hero-image{background-image:none!important}
+  .hero-slide:has(.hero-image[data-image*="hero-04-51.jpg"]) .hero-fade{background-image:linear-gradient(rgba(23,50,36,.03),rgba(23,50,36,.05) 88%,#fff)!important}
 }
